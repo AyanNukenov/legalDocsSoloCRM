@@ -1,0 +1,8 @@
+# С 29.11.2026 документы живут на solocrm.org (сайт solocrm-market).
+# HTML-файлы в этом репозитории остаются источником текстов: solocrm-market копирует их командой npm run sync:docs.
+# "!" нужен, чтобы переадресация срабатывала и для существующих файлов.
+/privacy-policy        https://solocrm.org/privacy  301!
+/privacy-policy.html   https://solocrm.org/privacy  301!
+/user-agrement         https://solocrm.org/terms    301!
+/user-agrement.html    https://solocrm.org/terms    301!
+/*                     https://solocrm.org/legal    301!
